@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idowu Opeoluwa Deborah | Network Engineer &amp; Cybersecurity Analyst</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--c:#22d3ee;--e:#34d399;--line:#ffffff1c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#0B0F19 linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px;color:#cbd5e1;font:17px/1.65 'IBM Plex Sans',sans-serif}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(350px at var(--x,50%) var(--y,30%),#22d3ee14,transparent)}
+h1,h2,h3,.brand{font-family:'Chakra Petch',sans-serif;color:#fff;line-height:1.15}
+h1{font-size:clamp(2.3rem,6vw,4.2rem);max-width:13ch}
+h2{font-size:2rem;margin-bottom:28px}
+a{color:var(--c)}
+ul{padding-left:18px}
+nav{position:fixed;inset:0 0 auto;z-index:5;display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding:12px 5vw;background:#0B0F19b3;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{margin-right:auto;font-size:1.2rem}
+#links{display:flex;gap:20px}
+#links a{color:#cbd5e1;text-decoration:none}
+#links a.on{color:var(--e);border-bottom:2px solid}
+button,.btn{font:inherit;cursor:pointer;background:#ffffff0a;color:#fff;border:1px solid var(--line);border-radius:6px;padding:7px 16px;text-decoration:none}
+button:hover,.btn:hover,button.on{border-color:var(--c);box-shadow:0 0 18px #22d3ee55}
+#burger{display:none}
+section{max-width:1040px;margin:auto;padding:90px 5vw 30px}
+#home{position:relative;max-width:none;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-left:7vw;overflow:hidden}
+#globe{position:absolute;inset:0;width:100%;height:100%}
+#home>:not(canvas){position:relative;pointer-events:none}
+#home .row{pointer-events:auto}
+#home p{max-width:48ch;margin:18px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:#ffffff0a;border:1px solid var(--line);border-radius:12px;padding:22px;backdrop-filter:blur(8px);transition:transform .15s,box-shadow .2s}
+.card:hover{box-shadow:0 0 28px #34d39933}
+button.card{text-align:left}
+#skillList{margin-top:20px}
+#skillList span{border:1px solid #34d39966;border-radius:6px;padding:8px 14px}
+.js .rv{opacity:0;translate:0 30px;transition:opacity .6s,translate .6s}
+.js .rv.in{opacity:1;translate:0}
+dialog{margin:auto;width:min(600px,92vw);max-height:85vh;background:#111827;color:#cbd5e1;border:1px solid var(--c);border-radius:12px;padding:24px}
+dialog::backdrop{background:#000a;backdrop-filter:blur(4px)}
+dialog h4{color:var(--e);margin-top:14px}
+#out{height:220px;overflow:auto;font-family:monospace;white-space:pre-wrap;margin:12px 0}
+#cmd{width:100%;font:16px monospace;background:#0B0F19;color:var(--e);border:1px solid var(--line);padding:10px}
+#fab{position:fixed;right:18px;bottom:18px;z-index:5;background:#111827;font-size:1.3rem}
+footer{text-align:center;padding:40px 16px 80px}
+:focus-visible{outline:2px solid var(--c)}
+@media(max-width:720px){#burger{display:block}#links{display:none;width:100%;flex-direction:column}#links.open{display:flex}#home{justify-content:flex-end;padding-bottom:80px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;translate:0;transition:none}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="#home">Deborah Idowu</a>
+  <button id="burger" aria-expanded="false">Menu</button>
+  <div id="links"><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#subnet">Subnet tool</a><a href="#certs">Credentials</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav>
+
+<section id="home">
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <h1>Network Engineer and Cybersecurity Analyst</h1>
+  <p>I'm Idowu Opeoluwa Deborah, based in Abuja. I bring IT support experience, CCNA and Cisco cybersecurity certifications, and an MSc in Computer Science.</p>
+  <div class="row"><a class="btn" href="#projects">View my work</a><a class="btn" download="Deborah_Idowu_CV.pdf" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtQm9sZE9ibGlxdWUgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YzIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNSAwIG9iago8PAovQ29udGVudHMgMTAgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgOSAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNiAwIG9iago8PAovQ29udGVudHMgMTEgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgOSAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNyAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDkgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9BdXRob3IgKFwoYW5vbnltb3VzXCkpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMjEwOTA0MzQrMDAnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMjEwOTA0MzQrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKElkb3d1IE9wZW9sdXdhIERlYm9yYWggQ1YpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKOSAwIG9iago8PAovQ291bnQgMiAvS2lkcyBbIDUgMCBSIDYgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iagoxMCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAxNjUwCj4+CnN0cmVhbQpHYXRtPGdKWyZrJjpOXmxxSXRsQGIoU0VYbyFTUzk6Nm5RKmAiWWlaMD5kLSYpSm1NP2ZlP0NtYSk9VmJodU4pPWlpLG1TYDBTb05dMipWbWBJU01JKjtlP0shKT5YOTNkOEFaXy07Tj9DXFBXVktTYXBCajFyYzwlUyY1PjNVUDVYR1hPWFc3RTwsPVdycSlBUGZNMWtMbFFNbCk0QDcpZixRWDRcIitSJ2teWEpiaVVncjBHNzFhSGFtQVRsREBDMEFQTSg/XW0wZTByXz4+N2VEQ2QrP0ooJiRETD4xTWtfcClTTjdpZ29YS2xLKSQ5WVtuTFM9YipaXEU1O0BTLyNYIzI6VW1aQmRnYmVXUyFYRW5nLDpkcWdZW2tgbCM1PCxQVydBL3RPY1RfTCtOK2lpI3MwVCdFTmdMPCRvOGwnPyVqPURtOS1vPnRHclNSJTowQDwkWDoyNGleVz4zXXFNbyYrU3VCNTVCZ2YsK0skIU5fW3I/RE1vLEBLaiQiOUBURCdfKldEKmFWc1ldOV50WDMsQipaN0xjRmNxJ01KM1dKa2s/LldoXWZMb1s9KDc2QkBzVidzSjJgUmIpWSMkUGBHOCJXQVIzZkYjbCxDT0dDXkxVOkpmUkw1ISphb3JlVmpwNSYoPSQuV3NxJ2c0dEBQWWNhPWQlSWQvYjJDN1RtPU1vO1FAZilaRjRkQHAscExoLmttVS5pIURuakk1ViFpSmgxWlNXSmtNL19CKSZxOXI2UzFdXS1ZZz10VUpVL1hQODUoO11dIVpqKCdIN1RFbmxVXlJRaU4/VWViZFVuZGpqTEUkaTgtazxpVUY8PENQYUcqUjc2bjdEXERnKCFePClKcmFQYGxdVHRgTEpSWWk0NiRfMy9eMHVAPSFxVW5VamkraDU/N0hAQDotRSdOTSRmQXQ4PnQ7NCJFOUdZcTgqPmZQNFkvNF9RXjxXYW9EP0VnOUQ/Nz8lVW0iQWEkbDslWWpdbDtQZElcVGtMQyxuJEUoTFdvbVIqWFNvYWhwTlQ5aFUkZ1lmUWVgKlAzaUdMPTgpQSk/REMwZi5GUmAwdCwkbW0vcVlQLTNbZWxrYjxJPSZONDhfZjUlXz5QbyRwNXFqZkIiQ2EuZV9YdXNgaCNVI2QyKVRgL1orZjFZYWIqcDVwTUU4OydUIj1XOm51KlAxM0RTPU5LdVckUTQ8KTdWKS45S1kpUT9xa1NbQmpgZScsIlxlcCtSRVZSbWxkSkctT2hJWUxjJW1RdERURC5cS0JqIkAxJEw5LUZbdTxVbVM9T3FcVjwmZFs8O2I2JmsvJTBrITsiJGMiUEgxPjshOChpVEcnaSJmQS8oUik3IkVSPGkzVEwrRyVdO3NQLT9EKTpZU1JsLUxaKmdgWCwva3BrYGVuRSZVKEkhK0E6OTVKb0Y7c247MSEoLSNqUSFXUiUyVF9pMFsrJjVrWj08T1hlZyMmK2orYT1pUVRkVCRGWGRRRytEKWNXJCN1WDsuVjUwPC8zLCosQ2IqNVVmTz9kRXI5SywoJmpscS0xcTpcTnVLc1IkY0xbQzBfZD1NTVpmNF4sWGswaDhKWm9fKm1hOS5HP1tCaUk6ZlFiPCRaOTA9dFBBbzk9XUA6SzE6ZzdVXFUvNTByYmQvTiNrXC9XQmRIWTpdbmIuanFcTzlTSXUkSSxpcU4kW05yMDFXIlJCZShzM1hmRCdpUjRRNkgiKVZRRD5rXUdQSVlEVFpGXyEzcU8oTCcuKiZoLmVCZDckaD4uX2NTbihkRDo+MFQqXyRnJ2E1LCdmQ3QzUExHLGtTSDtfTkhCKVZfNDFwbClSKDE6ZTRKdUMqXT5KWSplXWVhRUFudE0lP09oXE5YZk9QK1Mrc3NgPF9tMiZgZyNFSltPWlpSPT1IbGJwS0JgJyhBLU5icFgpX3BUOCguREAqTSY6JihYRVlARikwYyEvP05tO2skSFZxMUE5JnBXbnJcTFRsa2lSKV5mSGVkSlFqVWEpUkspPls8Y0dlVWt1RllUQmpvbHIoMiY3WE1iRnI0XlZqIVlfP0NHRj9xI1FMRF5XSy1qY1AkMkFPdGIjSjZXY1xtNWo5N2dhVGJzbj1aKS9qOGI+Kz9oOCZeRzszYGU6XG5lXFI0LVBhWE9LUFwyaz1WRCsrcmY0J2lyRnQ0LFZPKC9lNHJXPl5gOk5jfj5lbmRzdHJlYW0KZW5kb2JqCjExIDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDExNzAKPj4Kc3RyZWFtCkdhdG07OWxtJ2gmQUA3Lm9QI2heNzU+J3MtOHUuYFtJIWA3Jy9NTTQ+U0lhWCZzLDU9RTVxcCw+QDlSTS1gYWFiYkVZbV5WVmdea1lJZT9eM3IhYT1zKUFQPC0lYUhBKEwuS0YnXHFQZiYjJ3E4VTVMKjBtYnNZUSZJZVIpb2s4RydfQytoQlZuPTIpKFxrKFklIzRsUy5URTtTamRBQiMmKzRCQlgoJltVO1VZZEBMLWU2Iz0nQWtmIlw+YEpOYkxydExwWGBiW21dTU9FZGRsbVUqa2NyMWg9PltsUmVmSltpcUgsLVxeITNPVU5GKihoXDQqcmA0WCZuUV4+Ll1FLCt0W1g7YCxHUGVUNUl0dC9BSVkkKVppVVNUR11FSjA4YGAwMyNhJU11LyU8Nj5DQ2Y6Q0IuQWZjQj9DOVM3L0ZtWU9XSXRfQ2FVPTRGI1ohXkI8MHFNPz0uM1k7ZDdlTHApJFwhSjJQZmM6ZldiUU40VkdfQzptRmE/JFVGVkg0bEwtKEVpTksiSGo2SEk2J1wicVRUczBRa1JFTiRhPVxYKStAQHViVSUkNyFCSGJBbytuSUxDbDhBOCM1cHVobTw6R2JQLjRDRmNkJSYnUVImXCFgQjF0KkMiMF9iKXErJkxgaU4yKkosZnBSI1JKMmxhNjcqZT1WVU5dMi1mYThpTyw9bERILzlQcjxfRT48ZmwkJHFMTGolazFCJidhOzdLazVfW2kzZUolZ2RgVyo8WEUxV2ozQjdIdWI0bzk6UyRVOFBiR1tcSF9UXW5iXkA/OzciZzRZKjhZWyRrQCksOHRMWWVPWjhGLz8ubTM9QlFlLzokOWVgOGBKa2UxcTpXRkhMRzY/RURDPy5eIVlOQDRMJUw0XFc9VUE9UDc3c2A+R3VJZXBzYCU1WDsvWC5Ebj5QKjYnPUtaJXM6RidIU2xaQCxYPXRaQkZGWkM9QSdZaFpbWFo2RWtyLVxTNTs+LEl1LGxbVEQlLmZDTjFKUUBmNlc6bz1JbTgyW29abWNxQE06LTJmcVtJZUdmWzVoNDFfdGhgOGZ0RCstK0FPZ1xLYyxbSlBGJzVTZmRAXihnJzFTIUs8bz9CQGRfYzJpRzwqYEZncTZmQ19RMCssZy1CXDNPQElBV0BoK0tRb18uZV5dJ2xma1c+WGElWF9uTyZNTTpYMFdHcUYiK00+TzU7aGNNai4zYmsrdDhEaU4yaGpLKVY6Sk1lbCE+LlJVYmhwQVBgNV9JSjRoP2hdXEJGLT8hLGpIIXJOYExDRkpZKDxJIlEjRjxtcVkhNlBaYEEsTldSTXI0Z2kkVyZuazgwR0xJKjlnYTdgZi9jZD4lMlMxLGlRVUhqJT9TLE04Q0M4azFWYDQ9RUgpLyE5NUFEaFZIRltFNzlrWklhPm5xVnVSL2srYi5uRSV0WVRjVGJbOz9LOi5ZLXEsQE1SVGltdTI4cGxbWFxiImRsVig5Q10qODU+R1RvbGxCMTZVSz1tcCZzVileJGBSPD05cixabUFdW1RIWyhKKUpIRVtwTjNVbkxtWi5RWWN+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDEyCjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTEyIDAwMDAwIG4gCjAwMDAwMDAyMTkgMDAwMDAgbiAKMDAwMDAwMDMzMSAwMDAwMCBuIAowMDAwMDAwNDUwIDAwMDAwIG4gCjAwMDAwMDA2NTQgMDAwMDAgbiAKMDAwMDAwMDg1OCAwMDAwMCBuIAowMDAwMDAwOTI2IDAwMDAwIG4gCjAwMDAwMDEyMTggMDAwMDAgbiAKMDAwMDAwMTI4MyAwMDAwMCBuIAowMDAwMDAzMDI1IDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDg4ZWQ2ZGUxY2RmNGQwM2RmMmJlYWIzZmFjMGY5ZjIzPjw4OGVkNmRlMWNkZjRkMDNkZjJiZWFiM2ZhYzBmOWYyMz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gOCAwIFIKL1Jvb3QgNyAwIFIKL1NpemUgMTIKPj4Kc3RhcnR4cmVmCjQyODcKJSVFT0YK">Download CV</a><a class="btn" href="#contact">Contact me</a></div>
+</section>
+
+<section id="skills" class="rv">
+  <h2>Skills</h2>
+  <div class="row" id="tabs"></div>
+  <div class="row" id="skillList"></div>
+</section>
+
+<section id="projects" class="rv">
+  <h2>Projects and case studies</h2>
+  <div class="grid" id="cases"></div>
+</section>
+
+<section id="subnet" class="rv">
+  <h2>Subnet calculator</h2>
+  <div class="card"><label for="ip">IPv4 address and prefix</label><br><input id="ip" value="192.168.1.0/26" autocomplete="off" style="font:inherit;width:100%;max-width:320px;padding:9px;background:#0B0F19;color:#fff;border:1px solid var(--line);border-radius:6px"><div id="res" aria-live="polite" style="margin-top:14px"></div></div>
+</section>
+
+<section id="certs" class="rv">
+  <h2>Certifications and education</h2>
+  <div class="grid">
+    <div class="card"><h3>Certifications</h3><ul><li>Cisco Certified Network Associate (CCNA)</li><li>Cisco Junior Cybersecurity Analyst</li><li>Cisco Cybersecurity Fundamentals</li><li>SQL Certificate, Mimo</li><li>Microsoft Excel, Coursera Project Network</li></ul></div>
+    <div class="card"><h3>MSc Computer Science</h3><p>Federal University Oye-Ekiti</p><br><h3>B.Tech Industrial Mathematics</h3><p>Federal University of Technology, Minna</p></div>
+  </div>
+</section>
+
+<section id="experience" class="rv">
+  <h2>Experience</h2>
+  <div class="grid">
+    <div class="card"><h3>IT Support</h3><p>Genesis IT Support, 2024 to present</p><ul><li>Support staff with computer and software issues</li><li>Keep IT asset and incident records</li><li>Install software and apply updates</li></ul></div>
+    <div class="card"><h3>IT Support and Information Management Officer</h3><p>NYSC, Sep 2023 to Jul 2024</p><ul><li>Prepared reports and dashboards</li><li>Maintained digital records</li><li>Resolved hardware, software and network issues</li></ul></div>
+    <div class="card"><h3>Industrial Trainee</h3><p>Planning and Design, Apr to Sep 2021</p><ul><li>Assisted with hardware and software installation</li><li>Gave basic network support</li><li>Prepared Excel reports</li></ul></div>
+  </div>
+</section>
+
+<section id="contact" class="rv">
+  <h2>Contact</h2>
+  <div class="row"><a class="btn" href="mailto:deborahidowu775@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/deborahink">LinkedIn</a><a class="btn" href="https://github.com/YOUR-USERNAME">GitHub</a></div>
+</section>
+<footer>Idowu Opeoluwa Deborah. Press / to open the terminal.</footer>
+
+<button id="fab" aria-label="Open terminal">&gt;</button>
+<dialog id="modal"><div id="body"></div><br><form method="dialog"><button>Close</button></form></dialog>
+<dialog id="term" aria-label="Terminal"><div id="out">Type help to see commands.
+</div><input id="cmd" aria-label="Command" autocomplete="off" autocapitalize="off"><br><br><form method="dialog"><button>Close</button></form></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function subnet(t){
+  const m=t.trim().match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})\/(\d{1,2})$/);
+  if(!m)return null;
+  const n=m.slice(1).map(Number),p=n.pop();
+  if(p>32||n.some(o=>o>255))return null;
+  const ip=n.reduce((a,o)=>a*256+o,0),size=2**(32-p),net=Math.floor(ip/size)*size,last=net+size-1;
+  const d=x=>[24,16,8,0].map(s=>(x>>>s)&255).join('.'),edge=p>30;
+  return{'Subnet mask':d(2**32-size),'Network address':d(net),'Broadcast address':edge?'None':d(last),'Host range':d(edge?net:net+1)+' to '+d(edge?last:last-1),'Usable hosts':edge?size:size-2};
+}
+function calc(){const x=subnet($('#ip').value);$('#res').innerHTML=x?Object.entries(x).map(([k,v])=>`<p>${k}: <b>${v}</b></p>`).join(''):'Enter an address like 10.0.0.5/24'}
+$('#ip').oninput=calc;calc();
+
+const skills={Networking:['Routing and switching (CCNA)','VLANs and IP addressing (CCNA)','Network troubleshooting','Hardware support'],
+Cybersecurity:['Cybersecurity fundamentals','Account access support','Incident records','Policy-compliant data handling'],
+'Tools & Labs':['Windows','Microsoft 365','Microsoft Excel','SQL','HTML','CSS']};
+function show(tab){
+  $('#skillList').innerHTML=(tab==='All'?Object.values(skills).flat():skills[tab]).map(s=>`<span>${s}</span>`).join('');
+  all('#tabs button').forEach(b=>{b.classList.toggle('on',b.textContent===tab);b.setAttribute('aria-pressed',b.textContent===tab)});
+}
+['All',...Object.keys(skills)].forEach(t=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>show(t);$('#tabs').append(b)});
+show('All');
+
+const cases=[
+['Staff IT support','Staff need computer, software and access issues resolved to keep working.','Windows, software installation, system updates, account access support.','Supported daily operations, handling [X] requests a month with [X%] resolved within [time].'],
+['IT asset and incident records','Equipment and recurring issues are hard to track without organised records.','Asset, incident and issue records; IT documentation.','Kept organised records covering [X] assets and [X] incidents.'],
+['Management reporting','Management and staff need accurate information that is easy to find.','Microsoft Office, electronic filing, reports and dashboards.','Delivered reports and dashboards, cutting preparation time by [X%].'],
+['[Your network or security lab]','[What you set out to build or secure]','[Topology, devices and software you used]','[Result, with [X%] if measured, and a GitHub link]']];
+cases.forEach(([t,p,a,o])=>{
+  const c=document.createElement('button');c.className='card';c.innerHTML=`<h3>${t}</h3><p>${p}</p>`;
+  c.onclick=()=>{$('#body').innerHTML=`<h3>${t}</h3><h4>Problem</h4><p>${p}</p><h4>Architecture and tools</h4><p>${a}</p><h4>Outcome</h4><p>${o}</p>`;$('#modal').showModal()};
+  c.onmousemove=e=>{if(still)return;const r=c.getBoundingClientRect();c.style.transform=`perspective(700px) rotateX(${(.5-(e.clientY-r.top)/r.height)*10}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*10}deg)`};
+  c.onmouseleave=()=>c.style.transform='';
+  $('#cases').append(c);
+});
+
+$('#burger').onclick=()=>$('#burger').setAttribute('aria-expanded',$('#links').classList.toggle('open'));
+$('#links').onclick=()=>{$('#links').classList.remove('open');$('#burger').setAttribute('aria-expanded',false)};
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const reveal=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.08});
+  all('.rv').forEach(s=>reveal.observe(s));
+  const spy=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&all('#links a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))),{rootMargin:'-45% 0px -50% 0px'});
+  all('section').forEach(s=>spy.observe(s));
+}
+addEventListener('pointermove',e=>{document.body.style.setProperty('--x',e.clientX+'px');document.body.style.setProperty('--y',e.clientY+'px')});
+
+function openTerm(){if(!$('dialog[open]')){$('#term').showModal();$('#cmd').focus()}}
+$('#fab').onclick=openTerm;
+addEventListener('keydown',e=>{if(e.key==='/'&&!e.target.matches('input,textarea')){e.preventDefault();openTerm()}});
+$('#cmd').onkeydown=e=>{
+  if(e.key!=='Enter')return;
+  const v=e.target.value.trim().toLowerCase(),out=$('#out');e.target.value='';
+  if(v==='clear'){out.textContent='';return}
+  const go=['skills','subnet','certs','projects','experience','contact','home'].includes(v);
+  out.textContent+=`> ${v}\n`+(go?`Opening ${v}\n`:v==='help'?'skills, subnet, certs, projects, experience, contact, home, clear\n':'Unknown command. Type help.\n');
+  out.scrollTop=out.scrollHeight;
+  if(go){$('#term').close();$('#'+v).scrollIntoView()}
+};
+
+try{
+  const cv=$('#globe'),home=$('#home'),R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+  const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(50,1,.1,100),g=new THREE.Group();cam.position.z=7;scene.add(g);
+  const pts=[],N=130;
+  for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),a=i*2.39996;pts.push(new THREE.Vector3(Math.cos(a)*r,y,Math.sin(a)*r).multiplyScalar(2.3))}
+  const links=[];pts.forEach((p,i)=>pts.slice(i+1).forEach(q=>p.distanceTo(q)<.85&&links.push(p,q)));
+  g.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(links),new THREE.LineBasicMaterial({color:0x22d3ee,transparent:true,opacity:.25})));
+  g.add(new THREE.Points(new THREE.BufferGeometry().setFromPoints(pts),new THREE.PointsMaterial({color:0x34d399,size:.07})));
+  const hot=new THREE.Mesh(new THREE.SphereGeometry(.09,12,12),new THREE.MeshBasicMaterial({color:0xffffff}));hot.visible=false;g.add(hot);
+  const glow=new THREE.LineSegments(new THREE.BufferGeometry(),new THREE.LineBasicMaterial({color:0xffffff}));g.add(glow);
+  let mx=0,my=0,spin=0;
+  function size(){const w=home.clientWidth,h=home.clientHeight;R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();g.position.set(w>720?2.2:0,w>720?0:1.2,0);g.scale.setScalar(w>720?1:.7)}
+  size();addEventListener('resize',size);
+  home.addEventListener('pointermove',e=>{
+    const r=cv.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5;
+    let best,d=.08;
+    pts.forEach(p=>{const v=p.clone().applyMatrix4(g.matrixWorld);if(v.z<0)return;v.project(cam);const k=Math.hypot(v.x-mx*2,v.y+my*2);if(k<d){d=k;best=p}});
+    hot.visible=glow.visible=!!best;
+    if(best){hot.position.copy(best);const s=[];for(let i=0;i<links.length;i+=2)if(links[i]===best||links[i+1]===best)s.push(links[i],links[i+1]);glow.geometry.dispose();glow.geometry=new THREE.BufferGeometry().setFromPoints(s)}
+  });
+  (function loop(){if(!still)spin+=.0015;g.rotation.y+=(spin+mx-g.rotation.y)*.05;g.rotation.x+=(my*.6-g.rotation.x)*.05;R.render(scene,cam);requestAnimationFrame(loop)})();
+}catch(e){$('#globe').remove()}
+</script>
+</body>
+</html>
